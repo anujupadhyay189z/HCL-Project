@@ -1,0 +1,120 @@
+// =============================================================================
+// Project 7: Credit Card Transaction and Fraud Pattern Analysis
+// Power BI DAX Measures Library (Star Schema: fact_transactions + 4 dims)
+// =============================================================================
+
+// --- 1. Volume & Spend KPIs ---
+Total Transactions = COUNTROWS(fact_transactions)
+
+Total Spend USD = SUM(fact_transactions[amount])
+
+Avg Ticket Size USD = AVERAGE(fact_transactions[amount])
+
+// --- 2. Ground Truth (Labelled Fraud) KPIs ---
+Labelled Fraud Txns =
+CALCULATE(
+    COUNTROWS(fact_transactions),
+    fact_transactions[is_fraud] = 1
+)
+
+Labelled Fraud Rate % =
+DIVIDE([Labelled Fraud Txns], [Total Transactions], 0)
+
+Labelled Fraud Exposure USD =
+CALCULATE(
+    SUM(fact_transactions[amount]),
+    fact_transactions[is_fraud] = 1
+)
+
+// --- 3. Rule Engine Flagged Alert KPIs ---
+Flagged Transactions =
+CALCULATE(
+    COUNTROWS(fact_transactions),
+    fact_transactions[is_flagged] = 1
+)
+
+Flagged Alert Rate % =
+DIVIDE([Flagged Transactions], [Total Transactions], 0)
+
+Flagged Amount USD =
+CALCULATE(
+    SUM(fact_transactions[amount]),
+    fact_transactions[is_flagged] = 1
+)
+
+// --- 4. Confusion Matrix & Precision / Recall / F1 ---
+True Positives (Caught Fraud) =
+CALCULATE(
+    COUNTROWS(fact_transactions),
+    fact_transactions[is_flagged] = 1,
+    fact_transactions[is_fraud] = 1
+)
+
+False Positives (False Alerts) =
+CALCULATE(
+    COUNTROWS(fact_transactions),
+    fact_transactions[is_flagged] = 1,
+    fact_transactions[is_fraud] = 0
+)
+
+False Negatives (Missed Fraud) =
+CALCULATE(
+    COUNTROWS(fact_transactions),
+    fact_transactions[is_flagged] = 0,
+    fact_transactions[is_fraud] = 1
+)
+
+Fraud Precision % =
+DIVIDE([True Positives (Caught Fraud)], [Flagged Transactions], 0)
+
+Fraud Recall % =
+DIVIDE([True Positives (Caught Fraud)], [Labelled Fraud Txns], 0)
+
+Fraud F1 Score % =
+VAR P = [Fraud Precision %]
+VAR R = [Fraud Recall %]
+RETURN
+DIVIDE(2 * P * R, P + R, 0)
+
+False Positive Rate % =
+VAR FP = [False Positives (False Alerts)]
+VAR LegitTotal = CALCULATE(COUNTROWS(fact_transactions), fact_transactions[is_fraud] = 0)
+RETURN
+DIVIDE(FP, LegitTotal, 0)
+
+// --- 5. Financial Impact KPIs ---
+Fraud Dollars Prevented =
+CALCULATE(
+    SUM(fact_transactions[amount]),
+    fact_transactions[is_flagged] = 1,
+    fact_transactions[is_fraud] = 1
+)
+
+Dollar-Weighted Recall % =
+DIVIDE([Fraud Dollars Prevented], [Labelled Fraud Exposure USD], 0)
+
+Unrecovered Fraud Loss USD =
+[Labelled Fraud Exposure USD] - [Fraud Dollars Prevented]
+
+// --- 6. Rule-Specific Alert Counts ---
+R1 Velocity Burst Alerts =
+CALCULATE(COUNTROWS(fact_transactions), fact_transactions[rule_velocity_burst] = 1)
+
+R2 Duplicate Swipe Alerts =
+CALCULATE(COUNTROWS(fact_transactions), fact_transactions[rule_duplicate_swipe] = 1)
+
+R3 Impossible Travel Alerts =
+CALCULATE(COUNTROWS(fact_transactions), fact_transactions[rule_impossible_travel] = 1)
+
+R4 High-Value Outlier Alerts =
+CALCULATE(COUNTROWS(fact_transactions), fact_transactions[rule_amount_outlier] = 1)
+
+R5 Midnight High-Risk CNP Alerts =
+CALCULATE(COUNTROWS(fact_transactions), fact_transactions[rule_midnight_high_risk] = 1)
+
+Midnight Velocity Crossing Alerts =
+CALCULATE(
+    COUNTROWS(fact_transactions),
+    fact_transactions[rule_velocity_burst] = 1,
+    fact_transactions[txn_hour] IN {23, 0}
+)

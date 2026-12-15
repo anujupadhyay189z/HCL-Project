@@ -1,0 +1,199 @@
+{
+  "data_quality": {
+    "raw_row_count": 50217,
+    "malformed_timestamps_standardized": 40,
+    "unparseable_timestamps_dropped": 0,
+    "duplicate_transaction_ids_removed": 125,
+    "channel_values_normalized": 150,
+    "missing_merchant_category_imputed": 85,
+    "missing_city_imputed": 60,
+    "missing_country_imputed": 30,
+    "orphan_card_rows_quarantined": 12,
+    "negative_amount_rows_quarantined": 41,
+    "zero_amount_rows_quarantined": 15,
+    "clean_valid_row_count": 50025,
+    "quarantined_row_count": 67,
+    "clean_fraud_count": 600,
+    "clean_legit_count": 49425,
+    "clean_fraud_rate_pct": 1.1994
+  },
+  "portfolio_kpis": {
+    "total_clean_transactions": 50025,
+    "total_spend_usd": 6271711.64,
+    "labelled_fraud_count": 600,
+    "labelled_fraud_usd": 350424.28,
+    "fraud_rate_pct": 1.199,
+    "flagged_count": 1030,
+    "flagged_rate_pct": 2.059,
+    "midnight_window_velocity_alerts": 25
+  },
+  "rule_evaluation": [
+    {
+      "rule_name": "R1: Velocity Burst (>=3 txns / 10m)",
+      "column_name": "rule_velocity_burst",
+      "flagged_count": 92,
+      "labelled_fraud_count": 600,
+      "true_positives": 91,
+      "false_positives": 1,
+      "false_negatives": 509,
+      "true_negatives": 49424,
+      "precision_pct": 98.91,
+      "recall_pct": 15.17,
+      "f1_score_pct": 26.3,
+      "false_positive_rate_pct": 0.002,
+      "flagged_amount_usd": 12441.06,
+      "fraud_prevented_usd": 12269.56
+    },
+    {
+      "rule_name": "R2: Duplicate Swipe (<=120s same amt)",
+      "column_name": "rule_duplicate_swipe",
+      "flagged_count": 45,
+      "labelled_fraud_count": 600,
+      "true_positives": 45,
+      "false_positives": 0,
+      "false_negatives": 555,
+      "true_negatives": 49425,
+      "precision_pct": 100.0,
+      "recall_pct": 7.5,
+      "f1_score_pct": 13.95,
+      "false_positive_rate_pct": 0.0,
+      "flagged_amount_usd": 20128.41,
+      "fraud_prevented_usd": 20128.41
+    },
+    {
+      "rule_name": "R3: Impossible Travel (>800 km/h)",
+      "column_name": "rule_impossible_travel",
+      "flagged_count": 224,
+      "labelled_fraud_count": 600,
+      "true_positives": 54,
+      "false_positives": 170,
+      "false_negatives": 546,
+      "true_negatives": 49255,
+      "precision_pct": 24.11,
+      "recall_pct": 9.0,
+      "f1_score_pct": 13.11,
+      "false_positive_rate_pct": 0.344,
+      "flagged_amount_usd": 77967.35,
+      "fraud_prevented_usd": 58346.73
+    },
+    {
+      "rule_name": "R4: High-Value Outlier (Z>=3 or 5x med)",
+      "column_name": "rule_amount_outlier",
+      "flagged_count": 657,
+      "labelled_fraud_count": 600,
+      "true_positives": 279,
+      "false_positives": 378,
+      "false_negatives": 321,
+      "true_negatives": 49047,
+      "precision_pct": 42.47,
+      "recall_pct": 46.5,
+      "f1_score_pct": 44.39,
+      "false_positive_rate_pct": 0.7648,
+      "flagged_amount_usd": 534350.61,
+      "fraud_prevented_usd": 284595.6
+    },
+    {
+      "rule_name": "R5: Midnight High-Risk CNP (00-04h)",
+      "column_name": "rule_midnight_high_risk",
+      "flagged_count": 162,
+      "labelled_fraud_count": 600,
+      "true_positives": 122,
+      "false_positives": 40,
+      "false_negatives": 478,
+      "true_negatives": 49385,
+      "precision_pct": 75.31,
+      "recall_pct": 20.33,
+      "f1_score_pct": 32.02,
+      "false_positive_rate_pct": 0.0809,
+      "flagged_amount_usd": 100715.82,
+      "fraud_prevented_usd": 87262.8
+    },
+    {
+      "rule_name": "Combined Rule Engine (Any Rule)",
+      "column_name": "is_flagged",
+      "flagged_count": 1030,
+      "labelled_fraud_count": 600,
+      "true_positives": 442,
+      "false_positives": 588,
+      "false_negatives": 158,
+      "true_negatives": 48837,
+      "precision_pct": 42.91,
+      "recall_pct": 73.67,
+      "f1_score_pct": 54.23,
+      "false_positive_rate_pct": 1.1897,
+      "flagged_amount_usd": 607806.71,
+      "fraud_prevented_usd": 325335.49
+    }
+  ],
+  "ml_comparison": {
+    "test_rows": 15008,
+    "test_fraud_count": 169,
+    "rule_engine_test": {
+      "precision_pct": 39.18,
+      "recall_pct": 73.96,
+      "f1_pct": 51.23
+    },
+    "logistic_regression_balanced": {
+      "precision_pct": 14.9,
+      "recall_pct": 92.31,
+      "f1_pct": 25.66,
+      "roc_auc": 0.9837,
+      "pr_auc": 0.7393
+    },
+    "isolation_forest_unsupervised": {
+      "precision_pct": 62.5,
+      "recall_pct": 71.01,
+      "f1_pct": 66.48
+    }
+  },
+  "fraud_pattern_breakdown": [
+    {
+      "fraud_pattern": "Amount_Outlier",
+      "txn_count": 125,
+      "flagged_count": 125,
+      "total_amount": 141914.53
+    },
+    {
+      "fraud_pattern": "Duplicate_Swipe",
+      "txn_count": 90,
+      "flagged_count": 67,
+      "total_amount": 40256.82
+    },
+    {
+      "fraud_pattern": "Impossible_Travel",
+      "txn_count": 55,
+      "flagged_count": 55,
+      "total_amount": 58944.37
+    },
+    {
+      "fraud_pattern": "Legitimate",
+      "txn_count": 49400,
+      "flagged_count": 563,
+      "total_amount": 5895694.32
+    },
+    {
+      "fraud_pattern": "Legitimate_HighValue",
+      "txn_count": 25,
+      "flagged_count": 25,
+      "total_amount": 25593.04
+    },
+    {
+      "fraud_pattern": "Low_Profile_CNP",
+      "txn_count": 45,
+      "flagged_count": 0,
+      "total_amount": 4844.27
+    },
+    {
+      "fraud_pattern": "Midnight_HighRisk_CNP",
+      "txn_count": 105,
+      "flagged_count": 105,
+      "total_amount": 80098.13
+    },
+    {
+      "fraud_pattern": "Velocity_Burst",
+      "txn_count": 180,
+      "flagged_count": 90,
+      "total_amount": 24366.16
+    }
+  ]
+}

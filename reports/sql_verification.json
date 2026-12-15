@@ -1,0 +1,18 @@
+{
+  "rows_verified": 50025,
+  "txns_in_10min_mismatches": 0,
+  "rule_velocity_burst_mismatches": 0,
+  "rule_duplicate_swipe_mismatches": 0,
+  "rule_midnight_high_risk_mismatches": 0,
+  "midnight_crossing_burst_txns": 8,
+  "sql_confusion_matrix": {
+    "total_txns": 50025.0,
+    "labelled_fraud": 600.0,
+    "flagged_txns": 1030.0,
+    "tp": 442.0,
+    "fp": 588.0,
+    "fn": 158.0,
+    "precision_pct": 42.91,
+    "recall_pct": 73.67
+  }
+}

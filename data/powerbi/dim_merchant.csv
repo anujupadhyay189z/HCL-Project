@@ -1,0 +1,181 @@
+merchant_id,merchant_name,merchant_category,mcc_code,merchant_risk_tier,typical_ticket,ticket_sigma,city,country_code,region,latitude,longitude
+MERCH-0001,Electronics Partner #001,Electronics & Gadgets,5732,High,240.0,0.75,New York,US,Northeast,40.6823,-74.0464
+MERCH-0002,Utilities Partner #002,Utilities & Telecom,4814,Low,85.0,0.5,Denver,US,West,39.7146,-105.0632
+MERCH-0003,Fuel Partner #003,Fuel & Gas,5541,Low,44.0,0.45,Dubai,AE,MENA,25.2181,55.3341
+MERCH-0004,Healthcare Partner #004,Healthcare & Pharmacy,5912,Low,65.0,0.65,Denver,US,West,39.6092,-104.9582
+MERCH-0005,Grocery Partner #005,Grocery & Supermarkets,5411,Low,48.0,0.55,Frankfurt,DE,Europe,50.1336,8.6814
+MERCH-0006,Utilities Partner #006,Utilities & Telecom,4814,Low,85.0,0.5,Miami,US,South,25.7566,-80.1929
+MERCH-0007,Utilities Partner #007,Utilities & Telecom,4814,Low,85.0,0.5,Frankfurt,DE,Europe,50.1099,8.7364
+MERCH-0008,Travel Partner #008,Travel & Airlines,4511,High,320.0,0.7,Sao Paulo,BR,LATAM,-23.5171,-46.7226
+MERCH-0009,Electronics Partner #009,Electronics & Gadgets,5732,High,240.0,0.75,Denver,US,West,39.7163,-104.9545
+MERCH-0010,Grocery Partner #010,Grocery & Supermarkets,5411,Low,48.0,0.55,Singapore,SG,APAC,1.2928,103.9186
+MERCH-0011,Healthcare Partner #011,Healthcare & Pharmacy,5912,Low,65.0,0.65,Austin,US,South,30.3245,-97.7372
+MERCH-0012,Fuel Partner #012,Fuel & Gas,5541,Low,44.0,0.45,Seattle,US,West,47.604,-122.3972
+MERCH-0013,Utilities Partner #013,Utilities & Telecom,4814,Low,85.0,0.5,Denver,US,West,39.6851,-105.0101
+MERCH-0014,Healthcare Partner #014,Healthcare & Pharmacy,5912,Low,65.0,0.65,Dubai,AE,MENA,25.2175,55.1967
+MERCH-0015,Digital Goods Partner #015,Digital Goods & Gaming,5816,High,55.0,0.85,Chicago,US,Midwest,41.8777,-87.6569
+MERCH-0016,Electronics Partner #016,Electronics & Gadgets,5732,High,240.0,0.75,London,GB,Europe,51.4988,-0.1859
+MERCH-0017,Healthcare Partner #017,Healthcare & Pharmacy,5912,Low,65.0,0.65,Boston,US,Northeast,42.3592,-71.063
+MERCH-0018,Fuel Partner #018,Fuel & Gas,5541,Low,44.0,0.45,Chicago,US,Midwest,41.9371,-87.656
+MERCH-0019,Fuel Partner #019,Fuel & Gas,5541,Low,44.0,0.45,Singapore,SG,APAC,1.3182,103.8861
+MERCH-0020,Utilities Partner #020,Utilities & Telecom,4814,Low,85.0,0.5,Seattle,US,West,47.5934,-122.2634
+MERCH-0021,Electronics Partner #021,Electronics & Gadgets,5732,High,240.0,0.75,New York,US,Northeast,40.6995,-74.0143
+MERCH-0022,Luxury Partner #022,Luxury & Jewelry,5944,High,410.0,0.75,Frankfurt,DE,Europe,50.0693,8.6823
+MERCH-0023,Online Retail Partner #023,Online Retail,5999,High,110.0,0.8,London,GB,Europe,51.4229,-0.1371
+MERCH-0024,Online Retail Partner #024,Online Retail,5999,High,110.0,0.8,Chicago,US,Midwest,41.9295,-87.722
+MERCH-0025,Electronics Partner #025,Electronics & Gadgets,5732,High,240.0,0.75,San Francisco,US,West,37.7508,-122.3714
+MERCH-0026,Electronics Partner #026,Electronics & Gadgets,5732,High,240.0,0.75,Miami,US,South,25.8515,-80.1587
+MERCH-0027,Fuel Partner #027,Fuel & Gas,5541,Low,44.0,0.45,Dubai,AE,MENA,25.2168,55.2531
+MERCH-0028,Travel Partner #028,Travel & Airlines,4511,High,320.0,0.7,Boston,US,Northeast,42.2935,-71.1001
+MERCH-0029,Fuel Partner #029,Fuel & Gas,5541,Low,44.0,0.45,Chicago,US,Midwest,41.9394,-87.7399
+MERCH-0030,Grocery Partner #030,Grocery & Supermarkets,5411,Low,48.0,0.55,San Francisco,US,West,37.7679,-122.5136
+MERCH-0031,Utilities Partner #031,Utilities & Telecom,4814,Low,85.0,0.5,Chicago,US,Midwest,41.8016,-87.6308
+MERCH-0032,Travel Partner #032,Travel & Airlines,4511,High,320.0,0.7,Miami,US,South,25.7934,-80.2193
+MERCH-0033,Fuel Partner #033,Fuel & Gas,5541,Low,44.0,0.45,Miami,US,South,25.741,-80.1901
+MERCH-0034,Dining Partner #034,Dining & Cafes,5812,Low,32.0,0.6,Dubai,AE,MENA,25.1653,55.3159
+MERCH-0035,Utilities Partner #035,Utilities & Telecom,4814,Low,85.0,0.5,Denver,US,West,39.6957,-105.0174
+MERCH-0036,Online Retail Partner #036,Online Retail,5999,High,110.0,0.8,Dubai,AE,MENA,25.1982,55.2361
+MERCH-0037,Department Stores Partner #037,Department Stores,5311,Medium,95.0,0.7,Boston,US,Northeast,42.4672,-71.0484
+MERCH-0038,Fuel Partner #038,Fuel & Gas,5541,Low,44.0,0.45,Boston,US,Northeast,42.4119,-71.0892
+MERCH-0039,Travel Partner #039,Travel & Airlines,4511,High,320.0,0.7,Miami,US,South,25.6976,-80.202
+MERCH-0040,Dining Partner #040,Dining & Cafes,5812,Low,32.0,0.6,Dubai,AE,MENA,25.1847,55.2333
+MERCH-0041,Fuel Partner #041,Fuel & Gas,5541,Low,44.0,0.45,Frankfurt,DE,Europe,50.1375,8.6761
+MERCH-0042,Grocery Partner #042,Grocery & Supermarkets,5411,Low,48.0,0.55,Frankfurt,DE,Europe,50.0736,8.6061
+MERCH-0043,Grocery Partner #043,Grocery & Supermarkets,5411,Low,48.0,0.55,Boston,US,Northeast,42.3853,-71.0461
+MERCH-0044,Electronics Partner #044,Electronics & Gadgets,5732,High,240.0,0.75,Denver,US,West,39.7515,-105.0138
+MERCH-0045,Luxury Partner #045,Luxury & Jewelry,5944,High,410.0,0.75,Austin,US,South,30.3043,-97.7022
+MERCH-0046,Utilities Partner #046,Utilities & Telecom,4814,Low,85.0,0.5,Austin,US,South,30.2368,-97.6841
+MERCH-0047,Utilities Partner #047,Utilities & Telecom,4814,Low,85.0,0.5,Denver,US,West,39.7719,-105.0158
+MERCH-0048,Electronics Partner #048,Electronics & Gadgets,5732,High,240.0,0.75,San Francisco,US,West,37.6538,-122.4345
+MERCH-0049,Luxury Partner #049,Luxury & Jewelry,5944,High,410.0,0.75,Dubai,AE,MENA,25.1843,55.3586
+MERCH-0050,Healthcare Partner #050,Healthcare & Pharmacy,5912,Low,65.0,0.65,San Francisco,US,West,37.7467,-122.4646
+MERCH-0051,Grocery Partner #051,Grocery & Supermarkets,5411,Low,48.0,0.55,Chicago,US,Midwest,41.9297,-87.5559
+MERCH-0052,Utilities Partner #052,Utilities & Telecom,4814,Low,85.0,0.5,Austin,US,South,30.231,-97.801
+MERCH-0053,Electronics Partner #053,Electronics & Gadgets,5732,High,240.0,0.75,Austin,US,South,30.3233,-97.7484
+MERCH-0054,Online Retail Partner #054,Online Retail,5999,High,110.0,0.8,Miami,US,South,25.6964,-80.1833
+MERCH-0055,Utilities Partner #055,Utilities & Telecom,4814,Low,85.0,0.5,Miami,US,South,25.6584,-80.2079
+MERCH-0056,Healthcare Partner #056,Healthcare & Pharmacy,5912,Low,65.0,0.65,Denver,US,West,39.7283,-104.9158
+MERCH-0057,Luxury Partner #057,Luxury & Jewelry,5944,High,410.0,0.75,London,GB,Europe,51.453,-0.1422
+MERCH-0058,Luxury Partner #058,Luxury & Jewelry,5944,High,410.0,0.75,Miami,US,South,25.7141,-80.2403
+MERCH-0059,Healthcare Partner #059,Healthcare & Pharmacy,5912,Low,65.0,0.65,Chicago,US,Midwest,41.8292,-87.5759
+MERCH-0060,Digital Goods Partner #060,Digital Goods & Gaming,5816,High,55.0,0.85,San Francisco,US,West,37.7736,-122.3913
+MERCH-0061,Healthcare Partner #061,Healthcare & Pharmacy,5912,Low,65.0,0.65,Denver,US,West,39.7676,-105.0926
+MERCH-0062,Utilities Partner #062,Utilities & Telecom,4814,Low,85.0,0.5,Denver,US,West,39.6158,-105.0016
+MERCH-0063,Dining Partner #063,Dining & Cafes,5812,Low,32.0,0.6,Miami,US,South,25.7928,-80.2567
+MERCH-0064,Fuel Partner #064,Fuel & Gas,5541,Low,44.0,0.45,Chicago,US,Midwest,41.8437,-87.6205
+MERCH-0065,Online Retail Partner #065,Online Retail,5999,High,110.0,0.8,Denver,US,West,39.7385,-104.9747
+MERCH-0066,Online Retail Partner #066,Online Retail,5999,High,110.0,0.8,New York,US,Northeast,40.7391,-73.9948
+MERCH-0067,Healthcare Partner #067,Healthcare & Pharmacy,5912,Low,65.0,0.65,Lagos,NG,Africa,6.4276,3.3859
+MERCH-0068,Electronics Partner #068,Electronics & Gadgets,5732,High,240.0,0.75,Boston,US,Northeast,42.3312,-71.0349
+MERCH-0069,Grocery Partner #069,Grocery & Supermarkets,5411,Low,48.0,0.55,Austin,US,South,30.2653,-97.7154
+MERCH-0070,Utilities Partner #070,Utilities & Telecom,4814,Low,85.0,0.5,Boston,US,Northeast,42.3724,-71.0619
+MERCH-0071,Luxury Partner #071,Luxury & Jewelry,5944,High,410.0,0.75,New York,US,Northeast,40.6858,-74.0181
+MERCH-0072,Electronics Partner #072,Electronics & Gadgets,5732,High,240.0,0.75,Miami,US,South,25.7571,-80.2472
+MERCH-0073,Travel Partner #073,Travel & Airlines,4511,High,320.0,0.7,London,GB,Europe,51.4533,-0.1308
+MERCH-0074,Grocery Partner #074,Grocery & Supermarkets,5411,Low,48.0,0.55,Seattle,US,West,47.6196,-122.3416
+MERCH-0075,Dining Partner #075,Dining & Cafes,5812,Low,32.0,0.6,Denver,US,West,39.7275,-105.0461
+MERCH-0076,Travel Partner #076,Travel & Airlines,4511,High,320.0,0.7,Denver,US,West,39.7282,-104.9605
+MERCH-0077,Luxury Partner #077,Luxury & Jewelry,5944,High,410.0,0.75,Miami,US,South,25.744,-80.2146
+MERCH-0078,Healthcare Partner #078,Healthcare & Pharmacy,5912,Low,65.0,0.65,Austin,US,South,30.2592,-97.7635
+MERCH-0079,Luxury Partner #079,Luxury & Jewelry,5944,High,410.0,0.75,London,GB,Europe,51.4474,-0.1565
+MERCH-0080,Luxury Partner #080,Luxury & Jewelry,5944,High,410.0,0.75,Seattle,US,West,47.6374,-122.377
+MERCH-0081,Digital Goods Partner #081,Digital Goods & Gaming,5816,High,55.0,0.85,New York,US,Northeast,40.6693,-73.9779
+MERCH-0082,Dining Partner #082,Dining & Cafes,5812,Low,32.0,0.6,Austin,US,South,30.2599,-97.8119
+MERCH-0083,Utilities Partner #083,Utilities & Telecom,4814,Low,85.0,0.5,San Francisco,US,West,37.8179,-122.4824
+MERCH-0084,Fuel Partner #084,Fuel & Gas,5541,Low,44.0,0.45,Boston,US,Northeast,42.3658,-71.04
+MERCH-0085,Digital Goods Partner #085,Digital Goods & Gaming,5816,High,55.0,0.85,London,GB,Europe,51.4605,-0.1764
+MERCH-0086,Travel Partner #086,Travel & Airlines,4511,High,320.0,0.7,Seattle,US,West,47.5747,-122.4696
+MERCH-0087,Travel Partner #087,Travel & Airlines,4511,High,320.0,0.7,Boston,US,Northeast,42.3083,-71.0355
+MERCH-0088,Luxury Partner #088,Luxury & Jewelry,5944,High,410.0,0.75,Austin,US,South,30.268,-97.6933
+MERCH-0089,Utilities Partner #089,Utilities & Telecom,4814,Low,85.0,0.5,Denver,US,West,39.8186,-105.0434
+MERCH-0090,Travel Partner #090,Travel & Airlines,4511,High,320.0,0.7,Boston,US,Northeast,42.3938,-71.0684
+MERCH-0091,Online Retail Partner #091,Online Retail,5999,High,110.0,0.8,New York,US,Northeast,40.6912,-73.9025
+MERCH-0092,Luxury Partner #092,Luxury & Jewelry,5944,High,410.0,0.75,Denver,US,West,39.7533,-104.9627
+MERCH-0093,Department Stores Partner #093,Department Stores,5311,Medium,95.0,0.7,Boston,US,Northeast,42.3007,-71.1245
+MERCH-0094,Luxury Partner #094,Luxury & Jewelry,5944,High,410.0,0.75,Miami,US,South,25.7754,-80.2031
+MERCH-0095,Healthcare Partner #095,Healthcare & Pharmacy,5912,Low,65.0,0.65,San Francisco,US,West,37.6556,-122.4289
+MERCH-0096,Grocery Partner #096,Grocery & Supermarkets,5411,Low,48.0,0.55,Boston,US,Northeast,42.406,-71.0091
+MERCH-0097,Department Stores Partner #097,Department Stores,5311,Medium,95.0,0.7,Boston,US,Northeast,42.3799,-71.1338
+MERCH-0098,Dining Partner #098,Dining & Cafes,5812,Low,32.0,0.6,Singapore,SG,APAC,1.3836,103.8821
+MERCH-0099,Department Stores Partner #099,Department Stores,5311,Medium,95.0,0.7,Miami,US,South,25.6771,-80.2112
+MERCH-0100,Electronics Partner #100,Electronics & Gadgets,5732,High,240.0,0.75,Seattle,US,West,47.6148,-122.3314
+MERCH-0101,Electronics Partner #101,Electronics & Gadgets,5732,High,240.0,0.75,Sao Paulo,BR,LATAM,-23.4991,-46.6884
+MERCH-0102,Digital Goods Partner #102,Digital Goods & Gaming,5816,High,55.0,0.85,New York,US,Northeast,40.6616,-74.024
+MERCH-0103,Online Retail Partner #103,Online Retail,5999,High,110.0,0.8,Singapore,SG,APAC,1.3497,103.8115
+MERCH-0104,Electronics Partner #104,Electronics & Gadgets,5732,High,240.0,0.75,Miami,US,South,25.8054,-80.1948
+MERCH-0105,Fuel Partner #105,Fuel & Gas,5541,Low,44.0,0.45,San Francisco,US,West,37.7651,-122.4206
+MERCH-0106,Luxury Partner #106,Luxury & Jewelry,5944,High,410.0,0.75,San Francisco,US,West,37.7745,-122.3838
+MERCH-0107,Healthcare Partner #107,Healthcare & Pharmacy,5912,Low,65.0,0.65,New York,US,Northeast,40.7387,-74.0466
+MERCH-0108,Healthcare Partner #108,Healthcare & Pharmacy,5912,Low,65.0,0.65,Austin,US,South,30.2382,-97.7005
+MERCH-0109,Healthcare Partner #109,Healthcare & Pharmacy,5912,Low,65.0,0.65,Seattle,US,West,47.6822,-122.3898
+MERCH-0110,Grocery Partner #110,Grocery & Supermarkets,5411,Low,48.0,0.55,Austin,US,South,30.2364,-97.8123
+MERCH-0111,Luxury Partner #111,Luxury & Jewelry,5944,High,410.0,0.75,Boston,US,Northeast,42.3912,-71.0591
+MERCH-0112,Grocery Partner #112,Grocery & Supermarkets,5411,Low,48.0,0.55,New York,US,Northeast,40.6935,-74.0359
+MERCH-0113,Digital Goods Partner #113,Digital Goods & Gaming,5816,High,55.0,0.85,Boston,US,Northeast,42.3233,-71.125
+MERCH-0114,Department Stores Partner #114,Department Stores,5311,Medium,95.0,0.7,Seattle,US,West,47.5954,-122.2302
+MERCH-0115,Grocery Partner #115,Grocery & Supermarkets,5411,Low,48.0,0.55,San Francisco,US,West,37.8172,-122.3653
+MERCH-0116,Grocery Partner #116,Grocery & Supermarkets,5411,Low,48.0,0.55,Frankfurt,DE,Europe,50.0738,8.7192
+MERCH-0117,Department Stores Partner #117,Department Stores,5311,Medium,95.0,0.7,Denver,US,West,39.6687,-105.0467
+MERCH-0118,Fuel Partner #118,Fuel & Gas,5541,Low,44.0,0.45,Boston,US,Northeast,42.3899,-71.072
+MERCH-0119,Electronics Partner #119,Electronics & Gadgets,5732,High,240.0,0.75,Seattle,US,West,47.5216,-122.387
+MERCH-0120,Fuel Partner #120,Fuel & Gas,5541,Low,44.0,0.45,Chicago,US,Midwest,41.8445,-87.6239
+MERCH-0121,Online Retail Partner #121,Online Retail,5999,High,110.0,0.8,Dubai,AE,MENA,25.3183,55.2698
+MERCH-0122,Luxury Partner #122,Luxury & Jewelry,5944,High,410.0,0.75,Seattle,US,West,47.5647,-122.4158
+MERCH-0123,Luxury Partner #123,Luxury & Jewelry,5944,High,410.0,0.75,Denver,US,West,39.6593,-104.9896
+MERCH-0124,Healthcare Partner #124,Healthcare & Pharmacy,5912,Low,65.0,0.65,Sao Paulo,BR,LATAM,-23.6482,-46.5465
+MERCH-0125,Online Retail Partner #125,Online Retail,5999,High,110.0,0.8,Sao Paulo,BR,LATAM,-23.6324,-46.5884
+MERCH-0126,Luxury Partner #126,Luxury & Jewelry,5944,High,410.0,0.75,Denver,US,West,39.7937,-105.027
+MERCH-0127,Electronics Partner #127,Electronics & Gadgets,5732,High,240.0,0.75,Dubai,AE,MENA,25.222,55.3005
+MERCH-0128,Electronics Partner #128,Electronics & Gadgets,5732,High,240.0,0.75,San Francisco,US,West,37.7704,-122.393
+MERCH-0129,Digital Goods Partner #129,Digital Goods & Gaming,5816,High,55.0,0.85,Boston,US,Northeast,42.3701,-71.066
+MERCH-0130,Online Retail Partner #130,Online Retail,5999,High,110.0,0.8,Boston,US,Northeast,42.3901,-71.0568
+MERCH-0131,Utilities Partner #131,Utilities & Telecom,4814,Low,85.0,0.5,Chicago,US,Midwest,41.942,-87.7012
+MERCH-0132,Utilities Partner #132,Utilities & Telecom,4814,Low,85.0,0.5,Austin,US,South,30.2661,-97.7272
+MERCH-0133,Online Retail Partner #133,Online Retail,5999,High,110.0,0.8,Miami,US,South,25.6783,-80.1988
+MERCH-0134,Digital Goods Partner #134,Digital Goods & Gaming,5816,High,55.0,0.85,Seattle,US,West,47.64,-122.342
+MERCH-0135,Department Stores Partner #135,Department Stores,5311,Medium,95.0,0.7,Seattle,US,West,47.5291,-122.2295
+MERCH-0136,Online Retail Partner #136,Online Retail,5999,High,110.0,0.8,Chicago,US,Midwest,41.9495,-87.6765
+MERCH-0137,Fuel Partner #137,Fuel & Gas,5541,Low,44.0,0.45,Miami,US,South,25.793,-80.2328
+MERCH-0138,Healthcare Partner #138,Healthcare & Pharmacy,5912,Low,65.0,0.65,Boston,US,Northeast,42.3639,-71.0359
+MERCH-0139,Fuel Partner #139,Fuel & Gas,5541,Low,44.0,0.45,Denver,US,West,39.7721,-104.9114
+MERCH-0140,Electronics Partner #140,Electronics & Gadgets,5732,High,240.0,0.75,Miami,US,South,25.8482,-80.2224
+MERCH-0141,Healthcare Partner #141,Healthcare & Pharmacy,5912,Low,65.0,0.65,Denver,US,West,39.7637,-105.0437
+MERCH-0142,Online Retail Partner #142,Online Retail,5999,High,110.0,0.8,Lagos,NG,Africa,6.5248,3.3365
+MERCH-0143,Digital Goods Partner #143,Digital Goods & Gaming,5816,High,55.0,0.85,Seattle,US,West,47.6135,-122.3357
+MERCH-0144,Department Stores Partner #144,Department Stores,5311,Medium,95.0,0.7,Sao Paulo,BR,LATAM,-23.555,-46.6517
+MERCH-0145,Travel Partner #145,Travel & Airlines,4511,High,320.0,0.7,New York,US,Northeast,40.6806,-73.8732
+MERCH-0146,Healthcare Partner #146,Healthcare & Pharmacy,5912,Low,65.0,0.65,Seattle,US,West,47.577,-122.3574
+MERCH-0147,Online Retail Partner #147,Online Retail,5999,High,110.0,0.8,Lagos,NG,Africa,6.4584,3.4005
+MERCH-0148,Digital Goods Partner #148,Digital Goods & Gaming,5816,High,55.0,0.85,Frankfurt,DE,Europe,50.1276,8.7439
+MERCH-0149,Digital Goods Partner #149,Digital Goods & Gaming,5816,High,55.0,0.85,San Francisco,US,West,37.7524,-122.4097
+MERCH-0150,Healthcare Partner #150,Healthcare & Pharmacy,5912,Low,65.0,0.65,Miami,US,South,25.7667,-80.2315
+MERCH-0151,Luxury Partner #151,Luxury & Jewelry,5944,High,410.0,0.75,Dubai,AE,MENA,25.1205,55.291
+MERCH-0152,Utilities Partner #152,Utilities & Telecom,4814,Low,85.0,0.5,Miami,US,South,25.7691,-80.2531
+MERCH-0153,Utilities Partner #153,Utilities & Telecom,4814,Low,85.0,0.5,San Francisco,US,West,37.8326,-122.39
+MERCH-0154,Healthcare Partner #154,Healthcare & Pharmacy,5912,Low,65.0,0.65,London,GB,Europe,51.5852,-0.1662
+MERCH-0155,Online Retail Partner #155,Online Retail,5999,High,110.0,0.8,San Francisco,US,West,37.7016,-122.3821
+MERCH-0156,Digital Goods Partner #156,Digital Goods & Gaming,5816,High,55.0,0.85,Denver,US,West,39.6927,-104.9596
+MERCH-0157,Travel Partner #157,Travel & Airlines,4511,High,320.0,0.7,Chicago,US,Midwest,41.9239,-87.6191
+MERCH-0158,Utilities Partner #158,Utilities & Telecom,4814,Low,85.0,0.5,Miami,US,South,25.788,-80.1766
+MERCH-0159,Dining Partner #159,Dining & Cafes,5812,Low,32.0,0.6,New York,US,Northeast,40.723,-73.9639
+MERCH-0160,Luxury Partner #160,Luxury & Jewelry,5944,High,410.0,0.75,New York,US,Northeast,40.7062,-74.0752
+MERCH-0161,Fuel Partner #161,Fuel & Gas,5541,Low,44.0,0.45,Dubai,AE,MENA,25.2869,55.2471
+MERCH-0162,Digital Goods Partner #162,Digital Goods & Gaming,5816,High,55.0,0.85,Boston,US,Northeast,42.3979,-71.1623
+MERCH-0163,Department Stores Partner #163,Department Stores,5311,Medium,95.0,0.7,Singapore,SG,APAC,1.3703,103.675
+MERCH-0164,Grocery Partner #164,Grocery & Supermarkets,5411,Low,48.0,0.55,New York,US,Northeast,40.7678,-73.9559
+MERCH-0165,Healthcare Partner #165,Healthcare & Pharmacy,5912,Low,65.0,0.65,Seattle,US,West,47.6503,-122.3213
+MERCH-0166,Dining Partner #166,Dining & Cafes,5812,Low,32.0,0.6,Boston,US,Northeast,42.3443,-71.0531
+MERCH-0167,Grocery Partner #167,Grocery & Supermarkets,5411,Low,48.0,0.55,London,GB,Europe,51.5704,-0.0515
+MERCH-0168,Travel Partner #168,Travel & Airlines,4511,High,320.0,0.7,Seattle,US,West,47.5858,-122.3798
+MERCH-0169,Fuel Partner #169,Fuel & Gas,5541,Low,44.0,0.45,Denver,US,West,39.7664,-104.9739
+MERCH-0170,Healthcare Partner #170,Healthcare & Pharmacy,5912,Low,65.0,0.65,Miami,US,South,25.783,-80.2461
+MERCH-0171,Luxury Partner #171,Luxury & Jewelry,5944,High,410.0,0.75,Chicago,US,Midwest,41.947,-87.5482
+MERCH-0172,Luxury Partner #172,Luxury & Jewelry,5944,High,410.0,0.75,London,GB,Europe,51.4381,-0.1177
+MERCH-0173,Utilities Partner #173,Utilities & Telecom,4814,Low,85.0,0.5,Boston,US,Northeast,42.3167,-71.0619
+MERCH-0174,Luxury Partner #174,Luxury & Jewelry,5944,High,410.0,0.75,Austin,US,South,30.2981,-97.6191
+MERCH-0175,Healthcare Partner #175,Healthcare & Pharmacy,5912,Low,65.0,0.65,Denver,US,West,39.6897,-104.9291
+MERCH-0176,Luxury Partner #176,Luxury & Jewelry,5944,High,410.0,0.75,Boston,US,Northeast,42.3503,-71.0622
+MERCH-0177,Online Retail Partner #177,Online Retail,5999,High,110.0,0.8,Boston,US,Northeast,42.3908,-71.036
+MERCH-0178,Dining Partner #178,Dining & Cafes,5812,Low,32.0,0.6,Austin,US,South,30.328,-97.5418
+MERCH-0179,Luxury Partner #179,Luxury & Jewelry,5944,High,410.0,0.75,Austin,US,South,30.2722,-97.808
+MERCH-0180,Department Stores Partner #180,Department Stores,5311,Medium,95.0,0.7,Denver,US,West,39.7285,-105.017

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Power BI local cache / temp
+powerbi/pbip/**/.pbi/localSettings.json
+powerbi/pbip/**/SecurityBindings
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db

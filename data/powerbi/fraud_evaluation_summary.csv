@@ -1,0 +1,7 @@
+rule_name,column_name,flagged_count,labelled_fraud_count,true_positives,false_positives,false_negatives,true_negatives,precision_pct,recall_pct,f1_score_pct,false_positive_rate_pct,flagged_amount_usd,fraud_prevented_usd
+R1: Velocity Burst (>=3 txns / 10m),rule_velocity_burst,92,600,91,1,509,49424,98.91,15.17,26.3,0.002,12441.06,12269.56
+R2: Duplicate Swipe (<=120s same amt),rule_duplicate_swipe,45,600,45,0,555,49425,100.0,7.5,13.95,0.0,20128.41,20128.41
+R3: Impossible Travel (>800 km/h),rule_impossible_travel,224,600,54,170,546,49255,24.11,9.0,13.11,0.344,77967.35,58346.73
+R4: High-Value Outlier (Z>=3 or 5x med),rule_amount_outlier,657,600,279,378,321,49047,42.47,46.5,44.39,0.7648,534350.61,284595.6
+R5: Midnight High-Risk CNP (00-04h),rule_midnight_high_risk,162,600,122,40,478,49385,75.31,20.33,32.02,0.0809,100715.82,87262.8
+Combined Rule Engine (Any Rule),is_flagged,1030,600,442,588,158,48837,42.91,73.67,54.23,1.1897,607806.71,325335.49
